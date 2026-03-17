@@ -25,6 +25,7 @@ export default function App() {
   return (
     <SessionProvider session={session}>
       <div data-lk-theme="default" style={{ height: '100vh' }}>
+        <h1>LiveKit Demo Beta V.04</h1>
         <MyAgentView />
         <ControlBar controls={{ microphone: true, camera: false, screenShare: false }} />
         <RoomAudioRenderer />
